@@ -73,7 +73,7 @@ export const SOLUTIONS = [
   {
     category: 'INDUSTRIAL INTELLIGENCE',
     title: 'Mercury Capture',
-    image: '/public/images/mCapture.png',
+    image: '/public/images/mCapture.jpg',
     description:
       'Advanced data acquisition systems for industrial intelligence. Sensor-driven platforms for deep operational visibility.',
     bullets: [
