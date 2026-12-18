@@ -73,6 +73,7 @@ export const SOLUTIONS = [
   {
     category: 'INDUSTRIAL INTELLIGENCE',
     title: 'Mercury Capture',
+    image: '/public/images/mCapture.png',
     description:
       'Advanced data acquisition systems for industrial intelligence. Sensor-driven platforms for deep operational visibility.',
     bullets: [
@@ -84,6 +85,7 @@ export const SOLUTIONS = [
   },
   {
     category: 'LOGISTICS & TRANSPORT',
+    image: '/public/images/Mercury Fleet_ Smarter Logistics Ahead.png',
     title: 'Mercury Fleet',
     description:
       'AI-powered fleet management to optimize routes, reduce fuel usage, and improve safety.',
@@ -96,6 +98,7 @@ export const SOLUTIONS = [
   },
   {
     category: 'VEHICLE DIAGNOSTICS',
+    image: '/public/images/mTelematics.png',
     title: 'Mercury Telematics',
     description:
       'Deep vehicle diagnostics and performance monitoring for smart mobility systems.',

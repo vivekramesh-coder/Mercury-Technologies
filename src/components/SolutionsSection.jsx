@@ -20,9 +20,10 @@ export default function SolutionsSection({ onNavigate }) {
             className={`solution-row${solution.reverse ? ' is-reversed' : ''}`}
           >
             <div className="solution-media-col">
-              <div
+              <img
+                src={solution.image}
+                alt={solution.title}
                 className="image-placeholder solution-image-placeholder"
-                aria-label={`${solution.title} image placeholder`}
               />
             </div>
 

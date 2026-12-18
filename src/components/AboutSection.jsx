@@ -1,11 +1,13 @@
 import { ABOUT_CARDS, ABOUT_STATS } from '../data/siteContent';
 
 const IMAGE_PLACEHOLDER_SLOTS = [
-  { id: 'about-slot-1', staggered: false },
-  { id: 'about-slot-2', staggered: true },
-  { id: 'about-slot-3', staggered: false },
-  { id: 'about-slot-4', staggered: true },
+
+  { id: 'about-slot-1', staggered: false, image: '/public/images/image 1.jpeg', alt: 'About 1' },
+  { id: 'about-slot-2', staggered: true,  image: '/public/images/image 2.jpeg', alt: 'About 2' },
+  { id: 'about-slot-3', staggered: false, image: '/public/images/image 3.jpeg', alt: 'About 3' },
+  { id: 'about-slot-4', staggered: true,  image: '/public/images/image 4.jpeg', alt: 'About 4' },
 ];
+
 
 export default function AboutSection() {
   return (
@@ -45,10 +47,11 @@ export default function AboutSection() {
                 key={slot.id}
                 className={slot.staggered ? 'about-image-slot-staggered' : ''}
               >
-                <div
-                  className="image-placeholder about-image-placeholder"
-                  aria-label="About image placeholder"
-                />
+              <img
+                src={slot.image}
+                alt={slot.alt}
+                className="image-placeholder about-image-placeholder"
+              />
               </div>
             ))}
           </div>
