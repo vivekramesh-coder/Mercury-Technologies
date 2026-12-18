@@ -91,7 +91,7 @@ export default function Footer({ onNavigate }) {
           <div className="footer-col-contact">
             <h5 className="footer-heading">Contact</h5>
             <p className="footer-contact-text">Coimbatore, Tamil Nadu</p>
-            <p className="footer-contact-email">info@mercurytech.in</p>
+            <p className="footer-contact-email">info@mercurytechnology.in</p>
             <div className="footer-socials">
               <a
                 href="https://www.instagram.com/merc_urytechnology?igsh=NGRxY28wYnBnenJk"
