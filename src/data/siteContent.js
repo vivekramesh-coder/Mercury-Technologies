@@ -54,12 +54,7 @@ export const SERVICES = [
       'Leveraging artificial intelligence to streamline operations and drive intelligent growth.',
     contactOption: 'AI & Automation',
   },
-  {
-    title: 'IoT Systems',
-    description:
-      'Connecting devices and data to create smart, integrated environments for the future.',
-    contactOption: 'Service of Interest',
-  },
+ 
   {
     title: 'UI/UX Design',
     description:
@@ -111,18 +106,7 @@ export const SOLUTIONS = [
     ],
     reverse: false,
   },
-  {
-    category: 'SMART AGRICULTURE',
-    title: 'Mercury Agri',
-    description:
-      'IoT-powered smart farming solutions for precision agriculture and automation.',
-    bullets: [
-      'Soil moisture sensing',
-      'Automated irrigation',
-      'Crop health monitoring',
-    ],
-    reverse: true,
-  },
+
 ];
 
 export const CONTACT_SERVICE_OPTIONS = [
