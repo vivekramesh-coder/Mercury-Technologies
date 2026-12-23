@@ -3,9 +3,9 @@ import { ABOUT_CARDS, ABOUT_STATS } from '../data/siteContent';
 const IMAGE_PLACEHOLDER_SLOTS = [
 
   { id: 'about-slot-1', staggered: false, image: '/images/image 1.jpeg', alt: 'About 1' },
-  { id: 'about-slot-2', staggered: true,  image: '/images/image 2.jpeg', alt: 'About 2' },
-  { id: 'about-slot-3', staggered: false, image: '/images/image 3.jpeg', alt: 'About 3' },
-  { id: 'about-slot-4', staggered: true,  image: '/images/image 4.jpeg', alt: 'About 4' },
+  { id: 'about-slot-2', staggered: true,  image: '/images/image 2.png', alt: 'About 2' },
+  { id: 'about-slot-3', staggered: false, image: '/images/image 3.png', alt: 'About 3' },
+  { id: 'about-slot-4', staggered: true,  image: '/images/image 4.png', alt: 'About 4' },
 ];
 
 
